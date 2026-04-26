@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    {% load static %}
+    <title>Happy Birthday ❤️</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'Birthdayapp/style.css' %}">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🌄 Background Image Layer -->
+<div class="bg-image"></div>
+<div class="bg-overlay"></div>
+
+<!-- 💖 Floating Emojis -->
+<div class="floating">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>🥰</span>
+    <span>💘</span>
+    <span>🌸</span>
+</div>
+
+<!-- 🖼️ Floating Images -->
+<div class="floating-images">
+    <img src="{% static 'Birthdayapp/img1.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img2.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img3.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img4.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img5.jpeg' %}">
+</div>
+
+<div class="container">
+    <h1>Happy Birthday My Love ❤️</h1>
+
+    <p>
+        You are the best thing in my life 💖 <br>
+        Love you so so so much Bachha 👩‍❤️‍👨 <br>
+    </p>
+
+    <p>
+        🎉 It's Your Day Babe 🎉 ! <br>
+    </p>
+
+    <!-- 🎂 Countdown -->
+    <div id="countdown"></div>
+
+    <!-- Buttons -->
+    <div class="btn-group">
+        <a href="/gallery/" class="btn">Memories 📸</a>
+        <a href="/message/" class="btn">Special Message 💌</a>
+        <a href="/Propose/" class="btn">Our Moment ❤️</a>
+
+        <a href="/Video/" class="btn">You Created For Me 💖</a>
+        <a href="/Anime/" class="btn">Our Anime 🎬</a>
+        <button class="btn" onclick="showLove()">Click Me ❤️</button>
+    </div>
+</div>
+
+<!-- 💌 Popup -->
+<div id="popup">
+    <h3>For You 💖</h3>
+    <p>You are my happiness, my peace, and my forever ❤️</p>
+    <button onclick="closeLove()">Close</button>
+</div>
+
+{% comment %} <script>
+    var birthday = new Date("April 26, 2026 00:00:00").getTime();
+
+    var x = setInterval(function() {
+        var now = new Date().getTime();
+        var distance = birthday - now;
+
+        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        document.getElementById("countdown").innerHTML =
+            "🎂 Birthday in: " + days + " days";
+
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("countdown").innerHTML = "";
+        }
+    }, 1000);
+
+    function showLove() {
+        document.getElementById("popup").style.display = "block";
+    }
+
+    function closeLove() {
+        document.getElementById("popup").style.display = "none";
+    }
+</script> {% endcomment %}
+
+</body>
+</html>
+
+
+
+
+{% comment %} <!DOCTYPE html>
+<html>
+<head>
+    {% load static %}
+    <title>Happy Birthday ❤️</title>
+
+    <!-- Mobile Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'Birthdayapp/style.css' %}">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- 💖 Floating Emojis -->
+<div class="floating">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>🥰</span>
+    <span>💘</span>
+    <span>🌸</span>
+</div>
+
+<!-- 🖼️ Floating Images -->
+<div class="floating-images">
+    <img src="{% static 'Birthdayapp/img1.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img2.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img3.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img4.jpeg' %}">
+    <img src="{% static 'Birthdayapp/img5.jpeg' %}">
+</div>
+
+<div class="container">
+    <h1>Happy Birthday My Love ❤️</h1>
+
+    <p>
+        You are the best thing in my life 💖 <br>
+        Love you so so so much Bachha 👩‍❤️‍👨
+    </p>
+
+    <!-- 🎂 Countdown -->
+    <div id="countdown"></div>
+
+    <!-- Buttons -->
+    <div class="btn-group">
+        <a href="/gallery/" class="btn">Memories 📸</a>
+        <a href="/message/" class="btn">Special Message 💌</a>
+        <a href="/Propose/" class="btn">Our Moments ❤️</a>
+
+        <a href="/Video/" class="btn">You Created For Me 💖</a>
+        <a href="/Anime/" class="btn">Our Anime 🎬</a>
+        <button class="btn" onclick="showLove()">Click Me ❤️</button>
+    </div>
+</div>
+
+<!-- 💌 Popup -->
+<div id="popup">
+    <h3>For You 💖</h3>
+    <p>You are my happiness, my peace, and my forever ❤️</p>
+    <button onclick="closeLove()">Close</button>
+</div>
+
+<script>
+    // Countdown
+    var birthday = new Date("April 26, 2026 00:00:00").getTime();
+
+    var x = setInterval(function() {
+        var now = new Date().getTime();
+        var distance = birthday - now;
+
+        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        document.getElementById("countdown").innerHTML =
+            "🎂 Birthday in: " + days + " days";
+
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("countdown").innerHTML = "🎉 It's Her Day!";
+        }
+    }, 1000);
+
+    function showLove() {
+        document.getElementById("popup").style.display = "block";
+    }
+
+    function closeLove() {
+        document.getElementById("popup").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
+
+
+
+ {% endcomment %}
