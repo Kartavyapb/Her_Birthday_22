@@ -1,0 +1,191 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(270deg, #ff9a9e, #fad0c4);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    text-align: center;
+    color: #fff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Container */
+.container {
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* Heading */
+h1 {
+    font-size: 2.2rem;
+}
+
+/* Paragraph */
+p {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* Countdown */
+#countdown {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn-group {
+    margin-top: 20px;
+}
+
+.btn {
+    display: block;
+    width: 80%;
+    max-width: 250px;
+    margin: 10px auto;
+    padding: 12px;
+    background: white;
+    color: #ff4d6d;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+}
+
+.btn:hover {
+    background: #ff4d6d;
+    color: white;
+}
+
+/* Floating hearts */
+.floating span {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+/* Random positions */
+.floating span:nth-child(1) { left: 10%; }
+.floating span:nth-child(2) { left: 30%; }
+.floating span:nth-child(3) { left: 50%; }
+.floating span:nth-child(4) { left: 70%; }
+.floating span:nth-child(5) { left: 90%; }
+
+@keyframes float {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-10vh); }
+}
+
+/* Popup */
+#popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 300px;
+}
+
+/* Mobile optimization */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    #countdown {
+        font-size: 1rem;
+    }
+}
+
+.btn-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 buttons per row */
+    gap: 15px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.btn {
+    padding: 12px 15px;
+    border-radius: 25px;
+    background: white;
+    color: #ff4b5c;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #ff4b5c;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .btn-group {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row on mobile */
+    }
+}
+
+.floating-images img {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    object-fit: cover;
+    animation: floatImg 8s linear infinite;
+    opacity: 0.8;
+}
+
+/* Different positions */
+.floating-images img:nth-child(1) { left: 5%; animation-duration: 6s; }
+.floating-images img:nth-child(2) { left: 20%; animation-duration: 8s; }
+.floating-images img:nth-child(3) { left: 50%; animation-duration: 7s; }
+.floating-images img:nth-child(4) { left: 75%; animation-duration: 9s; }
+.floating-images img:nth-child(5) { left: 90%; animation-duration: 6s; }
+
+@keyframes floatImg {
+    0% {
+        bottom: -80px;
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        bottom: 110%;
+        transform: scale(1.1);
+        opacity: 0;
+    }
+}
+
+
+
+

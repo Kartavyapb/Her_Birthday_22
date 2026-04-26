@@ -1,0 +1,140 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+}
+
+/* Background */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    z-index: -1;
+}
+
+.container p {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: #333;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* COMMON IMAGE STYLE */
+.img {
+    position: absolute;
+    width: 100px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    opacity: 0.9;
+}
+
+/* 🔥 Smooth Different Movements */
+
+/* Left → Right */
+.img1 {
+    top: 15%;
+    animation: moveLR 12s linear infinite;
+}
+
+/* Right → Left */
+.img2 {
+    top: 70%;
+    animation: moveRL 14s linear infinite;
+}
+
+/* Top → Bottom */
+.img3 {
+    left: 20%;
+    animation: moveTB 13s linear infinite;
+}
+
+/* Bottom → Top */
+.img4 {
+    left: 80%;
+    animation: moveBT 15s linear infinite;
+}
+
+/* Diagonal ↘ */
+.img5 {
+    animation: moveDiag1 16s linear infinite;
+}
+
+/* Diagonal ↖ */
+.img6 {
+    animation: moveDiag2 17s linear infinite;
+}
+
+/* Floating zig-zag */
+.img7 {
+    animation: moveZig 18s ease-in-out infinite;
+}
+
+/* 🎬 Animations */
+
+/* Horizontal */
+@keyframes moveLR {
+    0% { left: -120px; }
+    100% { left: 110%; }
+}
+
+@keyframes moveRL {
+    0% { left: 110%; }
+    100% { left: -120px; }
+}
+
+/* Vertical */
+@keyframes moveTB {
+    0% { top: -120px; }
+    100% { top: 110%; }
+}
+
+@keyframes moveBT {
+    0% { top: 110%; }
+    100% { top: -120px; }
+}
+
+/* Diagonal */
+@keyframes moveDiag1 {
+    0% { top: 0%; left: -120px; }
+    100% { top: 100%; left: 110%; }
+}
+
+@keyframes moveDiag2 {
+    0% { top: 100%; left: 110%; }
+    100% { top: 0%; left: -120px; }
+}
+
+/* Zig-Zag Floating */
+@keyframes moveZig {
+    0% { top: 20%; left: 10%; }
+    25% { top: 40%; left: 80%; }
+    50% { top: 70%; left: 20%; }
+    75% { top: 30%; left: 60%; }
+    100% { top: 20%; left: 10%; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .img {
+        width: 75px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
